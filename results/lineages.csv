@@ -1,0 +1,4 @@
+level,linked_features,groups,multi_genus,median_genera,known_phylum,multi_phylum
+UniRef100,276,276,184,2.0,276,80
+MMseqs2,276,97,65,3.0,97,36
+Foldseek,276,38,33,9.5,38,26
